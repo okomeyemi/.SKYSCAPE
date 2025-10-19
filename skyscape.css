@@ -1,0 +1,104 @@
+.body{
+    background: linear-gradient(to right, rgba(131, 233, 247, 0.712), rgb(128, 191, 196), aliceblue);
+    background-size: 600% auto;
+    background-color: rgb(137, 208, 241);
+    animation: body 3s infinite;
+    
+}
+@keyframes body{
+    0%{
+        background-position: 0% 50%;
+    }
+    50%{
+        background-position: 100% 50%;
+    }
+    100%{
+        background-position: 100% 50%;
+    }
+}
+header{
+    border-radius: 10px;
+    padding-top: 30px;
+    position: relative;
+    height: 50vh;
+    text-align: center;
+    background: url(img/IMG-20251018-WA0005.jpg);
+}
+.icon{
+    cursor: auto;
+    pointer-events: stroke;
+    color: grey;
+    background: linear-gradient(to left, #ff69b4, #ffe68b, #87ceeb, white);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-size: 200% auto;
+    animation: icon 3s infinite;
+    transition: all 10s ease-in;
+}
+.icon :hover{
+    transform: 0%(scale(5));
+}
+@keyframes icon{
+    0%{
+        background-position: 0% 50%;
+    }
+    20%{
+        background-position: 90% 20%;
+    }
+    50%{
+        background-position: 50% 100%;
+    }
+    80%{
+        background-position: 40% 70%;
+    }
+    100%{
+        background-position: 100% 50%;
+    }
+}
+header h1{
+    font-size: 30px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: rgba(0, 0, 0, 0.699);
+}
+header h1.sknm{
+    color: aliceblue;
+}
+
+.pack{
+    text-align: center;
+    display: inline-block;
+    width: 520px;
+    padding-bottom: 10px;
+    border-radius: 10px;
+    background: rgb(192, 208, 209);
+    margin: 50px;
+    background: linear-gradient(to left, #ff69b4, #ffe68b, #87ceeb, white);
+    background-size: 200% auto;
+    animation: icon 3s infinite;
+}
+@keyframes pack{
+    0%{
+        background-position: 0% 50%;
+    }
+    20%{
+        background-position: 40% 70%;
+    }
+    50%{
+        background-position: 50% 100%;
+    }
+    80%{
+        background-position: 90% 20%;
+    }
+    100%{
+        background-position: 100% 50%;
+    }
+}
+.pack img{
+    width: 500px;
+    height: 300px;
+}
+.tag{
+    color: black;
+    text-align: center;
+    font-size: x-large;
+}
